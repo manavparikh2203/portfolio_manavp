@@ -286,15 +286,18 @@
       position: relative;
     }
 
-    .project-image img {
+    .project-image img,
+    .project-image svg {
       width: 100%;
       height: 100%;
       object-fit: cover;
+      display: block;
       transition: transform 0.3s ease;
     }
 
-    .project-card:hover .project-image img {
-      transform: scale(1.1);
+    .project-card:hover .project-image img,
+    .project-card:hover .project-image svg {
+      transform: scale(1.06);
     }
 
     .project-content {
@@ -695,11 +698,52 @@
     <div class="container">
       <h2 class="section-title">Projects</h2>
       <div class="projects-container">
-        <!-- Project 1 -->
+        <!-- Project 1: Autoscaling LLM Inference -->
         <div class="project-card">
           <div class="project-image">
-            <img src="https://www.scnsoft.com/blog-pictures/internet-of-things/iot-for-smart-city-merged.png"
-              alt="Autoscaling LLM Inference">
+            <svg viewBox="0 0 600 320" xmlns="http://www.w3.org/2000/svg" role="img"
+              aria-label="Autoscaling LLM Inference architecture visual">
+              <defs>
+                <linearGradient id="bg-llm" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#023e7d" />
+                  <stop offset="100%" stop-color="#001233" />
+                </linearGradient>
+              </defs>
+              <rect width="600" height="320" fill="url(#bg-llm)" />
+              <rect x="40" y="65" width="140" height="75" rx="10" fill="rgba(4,102,200,0.25)" stroke="#0466c8"
+                stroke-width="2" />
+              <text x="110" y="98" fill="#f8f9fa" font-size="15" font-family="Space Grotesk, sans-serif"
+                text-anchor="middle" font-weight="600">Workload Replay</text>
+              <text x="110" y="120" fill="#90c2f8" font-size="12" font-family="Poppins, sans-serif"
+                text-anchor="middle">Azure Trace · ShareGPT</text>
+
+              <line x1="180" y1="102" x2="225" y2="102" stroke="#63a9f5" stroke-width="2.5" />
+              <polygon points="225,96 237,102 225,108" fill="#63a9f5" />
+
+              <rect x="237" y="65" width="145" height="75" rx="10" fill="rgba(4,102,200,0.35)" stroke="#63a9f5"
+                stroke-width="2" />
+              <text x="309" y="98" fill="#f8f9fa" font-size="15" font-family="Space Grotesk, sans-serif"
+                text-anchor="middle" font-weight="600">Autoscaler &amp; Router</text>
+              <text x="309" y="120" fill="#90c2f8" font-size="12" font-family="Poppins, sans-serif"
+                text-anchor="middle">HPA · KEDA · EWMA KV</text>
+
+              <line x1="382" y1="102" x2="422" y2="102" stroke="#63a9f5" stroke-width="2.5" />
+              <polygon points="422,96 434,102 422,108" fill="#63a9f5" />
+
+              <rect x="434" y="65" width="126" height="75" rx="10" fill="rgba(4,102,200,0.25)" stroke="#0466c8"
+                stroke-width="2" />
+              <text x="497" y="98" fill="#f8f9fa" font-size="15" font-family="Space Grotesk, sans-serif"
+                text-anchor="middle" font-weight="600">vLLM + Slurm</text>
+              <text x="497" y="120" fill="#90c2f8" font-size="12" font-family="Poppins, sans-serif"
+                text-anchor="middle">Qwen2.5-1.5B · GKE</text>
+
+              <rect x="90" y="185" width="420" height="72" rx="10" fill="rgba(255,255,255,0.05)"
+                stroke="rgba(255,255,255,0.18)" stroke-width="1.5" />
+              <text x="300" y="215" fill="#f8f9fa" font-size="14" font-family="Space Grotesk, sans-serif"
+                text-anchor="middle" font-weight="600">Telemetry &amp; Serving SLOs</text>
+              <text x="300" y="238" fill="#cbd5e1" font-size="12" font-family="Poppins, sans-serif"
+                text-anchor="middle">TTFT Latency · GPU Hours · Cold-Start Mitigation</text>
+            </svg>
           </div>
           <div class="project-content">
             <h3 class="project-title">Autoscaling LLM Inference</h3>
@@ -723,11 +767,53 @@
           </div>
         </div>
 
-        <!-- Project 2 -->
+        <!-- Project 2: Quantization for Visual Question Answering -->
         <div class="project-card">
           <div class="project-image">
-            <img src="https://www.executivegrapevine.com/uploads/articles/story-job-candidate-caght-on-chatgpt.jpg"
-              alt="Quantization for Visual Question Answering">
+            <svg viewBox="0 0 600 320" xmlns="http://www.w3.org/2000/svg" role="img"
+              aria-label="Quantization for Visual Question Answering visual">
+              <defs>
+                <linearGradient id="bg-vqa" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#0353a4" />
+                  <stop offset="100%" stop-color="#001233" />
+                </linearGradient>
+              </defs>
+              <rect width="600" height="320" fill="url(#bg-vqa)" />
+              <rect x="55" y="75" width="145" height="170" rx="12" fill="rgba(255,255,255,0.06)" stroke="#63a9f5"
+                stroke-width="2" />
+              <text x="127" y="120" fill="#f8f9fa" font-size="15" font-family="Space Grotesk, sans-serif"
+                text-anchor="middle" font-weight="600">Image + Question</text>
+              <text x="127" y="148" fill="#90c2f8" font-size="12" font-family="Poppins, sans-serif"
+                text-anchor="middle">Multimodal Input</text>
+              <text x="127" y="175" fill="#cbd5e1" font-size="12" font-family="Poppins, sans-serif"
+                text-anchor="middle">VQA Evaluation</text>
+
+              <line x1="200" y1="160" x2="245" y2="160" stroke="#63a9f5" stroke-width="2.5" />
+              <polygon points="245,154 257,160 245,166" fill="#63a9f5" />
+
+              <rect x="257" y="65" width="160" height="190" rx="12" fill="rgba(4,102,200,0.3)" stroke="#0466c8"
+                stroke-width="2" />
+              <text x="337" y="102" fill="#f8f9fa" font-size="15" font-family="Space Grotesk, sans-serif"
+                text-anchor="middle" font-weight="600">Bit-Width Mapping</text>
+              <rect x="282" y="122" width="110" height="28" rx="6" fill="rgba(255,255,255,0.1)" />
+              <text x="337" y="141" fill="#f8f9fa" font-size="12" font-family="Poppins, sans-serif"
+                text-anchor="middle">High Sensitivity</text>
+              <rect x="282" y="162" width="110" height="28" rx="6" fill="rgba(4,102,200,0.45)" />
+              <text x="337" y="181" fill="#f8f9fa" font-size="12" font-family="Poppins, sans-serif"
+                text-anchor="middle">Lower Bit-Width</text>
+              <text x="337" y="225" fill="#90c2f8" font-size="12" font-family="Poppins, sans-serif"
+                text-anchor="middle">Adaptive Precision</text>
+
+              <line x1="417" y1="160" x2="452" y2="160" stroke="#63a9f5" stroke-width="2.5" />
+              <polygon points="452,154 464,160 452,166" fill="#63a9f5" />
+
+              <rect x="464" y="105" width="90" height="110" rx="12" fill="rgba(255,255,255,0.06)" stroke="#63a9f5"
+                stroke-width="2" />
+              <text x="509" y="152" fill="#f8f9fa" font-size="14" font-family="Space Grotesk, sans-serif"
+                text-anchor="middle" font-weight="600">Compute</text>
+              <text x="509" y="174" fill="#90c2f8" font-size="12" font-family="Poppins, sans-serif"
+                text-anchor="middle">vs. Accuracy</text>
+            </svg>
           </div>
           <div class="project-content">
             <h3 class="project-title">Quantization for Visual Question Answering</h3>
@@ -747,12 +833,46 @@
           </div>
         </div>
 
-        <!-- Project 3 -->
+        <!-- Project 3: Carbon Credit Marketplace -->
         <div class="project-card">
           <div class="project-image">
-            <img
-              src="https://media.licdn.com/dms/image/v2/D4E12AQHcFlL2PXEo9w/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1733237475312?e=2147483647&v=beta&t=21MvM3fkxjnrNq8lmNtwucmrV2j--RJ-0Syhh5VGWFQ"
-              alt="Carbon Credit Marketplace">
+            <svg viewBox="0 0 600 320" xmlns="http://www.w3.org/2000/svg" role="img"
+              aria-label="Carbon Credit Marketplace architecture visual">
+              <defs>
+                <linearGradient id="bg-eco" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#023e7d" />
+                  <stop offset="100%" stop-color="#001233" />
+                </linearGradient>
+              </defs>
+              <rect width="600" height="320" fill="url(#bg-eco)" />
+              <rect x="50" y="65" width="155" height="80" rx="10" fill="rgba(4,102,200,0.25)" stroke="#0466c8"
+                stroke-width="2" />
+              <text x="127" y="100" fill="#f8f9fa" font-size="14" font-family="Space Grotesk, sans-serif"
+                text-anchor="middle" font-weight="600">Express + REST API</text>
+              <text x="127" y="122" fill="#90c2f8" font-size="12" font-family="Poppins, sans-serif"
+                text-anchor="middle">TypeScript · JWT Auth</text>
+
+              <rect x="225" y="65" width="155" height="80" rx="10" fill="rgba(4,102,200,0.35)" stroke="#63a9f5"
+                stroke-width="2" />
+              <text x="302" y="100" fill="#f8f9fa" font-size="14" font-family="Space Grotesk, sans-serif"
+                text-anchor="middle" font-weight="600">Socket.io Trading</text>
+              <text x="302" y="122" fill="#90c2f8" font-size="12" font-family="Poppins, sans-serif"
+                text-anchor="middle">Live Chat &amp; Negotiation</text>
+
+              <rect x="400" y="65" width="150" height="80" rx="10" fill="rgba(4,102,200,0.25)" stroke="#0466c8"
+                stroke-width="2" />
+              <text x="475" y="100" fill="#f8f9fa" font-size="14" font-family="Space Grotesk, sans-serif"
+                text-anchor="middle" font-weight="600">PostgreSQL + Solana</text>
+              <text x="475" y="122" fill="#90c2f8" font-size="12" font-family="Poppins, sans-serif"
+                text-anchor="middle">Trades &amp; On-Chain Log</text>
+
+              <rect x="115" y="182" width="370" height="76" rx="10" fill="rgba(255,255,255,0.05)"
+                stroke="rgba(255,255,255,0.18)" stroke-width="1.5" />
+              <text x="300" y="213" fill="#f8f9fa" font-size="14" font-family="Space Grotesk, sans-serif"
+                text-anchor="middle" font-weight="600">Snowflake Analytics · HackNYU 2025</text>
+              <text x="300" y="236" fill="#cbd5e1" font-size="12" font-family="Poppins, sans-serif"
+                text-anchor="middle">3rd Place · Best Use of Snowflake AI · Seller Scoring</text>
+            </svg>
           </div>
           <div class="project-content">
             <h3 class="project-title">Carbon Credit Marketplace</h3>
